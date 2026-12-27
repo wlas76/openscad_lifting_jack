@@ -1,7 +1,8 @@
 # Lifting jack claw liner
 
 Parametric one-piece TPU liner for the floor and inner walls of the jack claw.
-Two short mirrored tabs occupy the central tooth gaps, one per side. Their ends limit motion along the claw. Each tab stops within the width of the teeth and has a flat underside. Both positive-Y outer corners have mirrored 1.4 × 2.0 mm lead-in chamfers.
+The two side walls follow the inside claw profile and extend vertically to Z23.50, 1 mm above the tooth crests. The interior is filled along the length of the liner, leaving a centered, open-ended top slot 4.00 mm wide and 3.50 mm deep.
+Two mirrored tabs extend from above the shoulders across the central tooth gaps, one per side. Their ends limit motion along the claw. The outer face of each tab follows the outer tooth profile with a horizontal setback up to Z20.75, then tapers flush with the side wall at the tooth crest height of Z22.50. Each tab has a flat underside. Both positive-Y outer corners have mirrored 1.4 × 2.0 mm lead-in chamfers.
 
 ## Reference geometry
 
@@ -22,8 +23,12 @@ tooth gaps in the assembly preview.
 | loor_thickness | 8.00 mm | Material above the floor |
 | `recess_diameter` | 15.00 mm | Diameter of the centered recess opening on the underside |
 | `recess_depth` | 2.00 mm | Flat-bottom recess depth, leaving 6.00 mm of material above the recess |
-| `wall_thickness` | 4.80 mm | Horizontal wall thickness |
-| `liner_top_z` | 16.00 mm | Shared upper edge of both walls and tabs, 12.30 mm above the floor |
+| `wall_thickness` | 4.80 mm | Base wall thickness used for the base channel and tab roots |
+| `rim_above_claw` | 1.00 mm | Height of the liner rim above the highest point of the claw |
+| `top_slot_width` | 4.00 mm | Width of the centered slot along the top of the liner |
+| `top_slot_depth` | 3.50 mm | Slot depth measured down from the liner rim |
+| `tab_contour_top_z` | 20.75 mm | Height where the locking tabs start tapering into the side walls |
+| `wall_fill_inset` | 2.70 mm | Inward offset used to size the base channel and tab roots |
 | `lock_end_clearance` | 0.40 mm | Nominal clearance at each end of each tab, giving a tab length of 14.20 mm |
 
 ## Preview, export and fit
@@ -41,6 +46,14 @@ tooth gaps in the assembly preview.
 4. Select `liner`, render with F6 and export as `lifting_jack_tpu_liner.stl`.
    Use the same material and settings as for the coupon. Check full-length fit
    on the unloaded claw.
+
+### Upper slot test coupon
+
+Select `top_coupon` to preview a centered 10 mm-long slice of the upper liner.
+It retains the full width and the 4.00 × 3.50 mm slot, with 7.00 mm of material
+below the slot. The overall height is 10.50 mm. The flat cut face is at Z0 for printing with the slot facing up.
+The intended material and printer are TPU 95A HF and the Bambu Lab X2D.
+Check the slot, outside slopes, and tab undersides in the layer preview before printing.
 
 ## Fit and validation
 
